@@ -1,0 +1,110 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'main/css/contact.css' %}">
+
+
+
+
+<div class="uk-height-medium uk-flex uk-flex-center uk-flex-middle uk-background-cover"
+    data-src="{% static 'main/images/genieCivil/casque.jpg' %}" uk-img>
+    <div class="uk-text-center uk-overlay uk-overlay-primary div-image-in">
+
+        <h2 class="service uk-heading-medium">Nous contacter</h2>
+    </div>
+</div>
+<!-- Section Nos Services -->
+<section class="uk-section uk-background-default">
+    <div class="uk-container">
+
+        <h2 class="contact-title">
+            N'hésitez pas à nous contacter
+        </h2>
+        <p>
+            Vous avez un projet de construction, d’acquisition d’une parcelle, un projet immobilier ; n’hésitez pas
+            à nous contacter. Notre équipe de professionnel reste à votre disposition. Tel: +237 696 17 54 05 |
+            +237 674 61 18 36
+        </p>
+        <h3 id="contact-sous-title">
+            Vous n'avez pas assez de temps? Pas de panique !
+        </h3>
+        <p>
+            Remplissez ce formulaire et nous vous contacterons dans les plus brefs délais.
+        </p>
+
+    </div>
+</section>
+<section class="uk-section">
+    <div class="uk-container">
+
+        <div class="uk-child-width-1-2@m" uk-grid>
+            <div class="div-form">
+                <form method="post" action="{% url 'main:contact' %}">
+                    {% csrf_token %}
+                    <fieldset class="uk-fieldset">
+
+                        <div class="uk-margin">
+                            <input class="uk-input uk-form-large" type="text" placeholder="Votre Nom" aria-label="Input"
+                                name="nom">
+                        </div>
+                        <div class="uk-margin">
+                            <input class="uk-input uk-form-large" type="email" placeholder="Votre E-mail"
+                                aria-label="Input" name="mail" required>
+                        </div>
+                        <div class="uk-margin">
+                            <input class="uk-input uk-form-large" type="text" placeholder="Objet" aria-label="Input"
+                                name="objet">
+                        </div>
+
+                        <div class="uk-margin">
+                            <textarea class="uk-textarea" rows="6" placeholder="Votre message" aria-label="Textarea"
+                                name="message" required></textarea>
+                        </div>
+                        {% if messages %}
+                        {% for message in messages %}
+                        <span{% if message.tags %} class="uk-alert uk-alert-{{ message.tags }}" {% endif %}
+                            data-uk-alert>
+                            <a class="uk-alert-close" uk-close></a>
+                            {{ message }}
+                            </span>
+                            {% endfor %}
+                            {% endif %}
+                            <button class="uk-button uk-button-secondary" type="submit">Envoyer le message</button>
+
+                    </fieldset>
+                </form>
+            </div>
+            <div class="data-contact">
+                <div class="uk-margin-bottom">
+                    <div class="uk-card uk-card-default uk-card-small uk-card-body div-icon">
+                        <span uk-icon="location" class="icon "></span>
+                        <p class="p-icon">
+                            Yaoundé Cameroun
+                        </p>
+                    </div>
+                </div>
+                <div class="uk-margin-bottom">
+                    <div class="uk-card uk-card-default uk-card-small uk-card-body div-icon">
+                        <span uk-icon="mail" class="icon "></span>
+                        <p class="p-icon">
+                            Marlonfreddy466@gmail.com | kegnemolone@gmail.com
+                        </p>
+                    </div>
+                </div>
+                <div class="uk-margin-bottom">
+                    <div class="uk-card uk-card-default uk-card-small uk-card-body div-icon">
+                        <span uk-icon="receiver" class="icon "></span>
+                        <p class="p-icon">
+                            +237 696 17 54 05 | +237 674 61 18 36 | +237 620 67 39 28
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

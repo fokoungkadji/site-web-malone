@@ -1,0 +1,13 @@
+{% load myfilter %}
+
+
+
+{% for category in categories %}
+
+<li class="{{ selected_tab|filter_selected:category.name_cat  }}">
+    <a class="dropdown-item uk-text-uppercase" href="{% url 'services:service_for_cat' category.id %}">{{ category.name_cat }}</a>
+</li>
+
+    
+{% endfor %}
+

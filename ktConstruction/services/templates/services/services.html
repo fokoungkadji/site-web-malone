@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'services/css/service.css' %}">
+
+<div class="uk-height-medium uk-flex uk-flex-center uk-flex-middle uk-background-cover"
+  data-src="{% static 'main/images/genieCivil/casque.jpg' %}" uk-img>
+  <div class="uk-text-center uk-overlay uk-overlay-primary div-image-in">
+
+    <h2 class="service uk-heading-medium">Nos Services</h2>
+  </div>
+</div>
+<!-- Section Nos Services -->
+<section class="uk-section">
+  <div class="uk-container">
+    
+    <div class="uk-child-width-1-3@m" uk-grid>
+
+      {% for service in services %}
+      <div>
+        <div class="uk-card uk-card-default">
+          <div class="uk-card-media-top">
+            <img src="{{ service.image_serv }}" alt="{{service.name_serv}}">
+          </div>
+          <div class="uk-card-body">
+            <h3 class="uk-card-title">{{service.name_serv}} </h3>
+            <p>{{service.description_serv}}</p>
+          </div>
+        </div>
+      </div>
+
+      {% endfor %}
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

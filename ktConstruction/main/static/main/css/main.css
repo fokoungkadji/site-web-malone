@@ -1,0 +1,44 @@
+
+
+
+:root {
+
+    --title-font-family: Montserrat, sans-serif;
+    --subtitle-font-family: Montserrat, sans-serif;
+    --content-font-family: Montserrat, sans-serif;
+    
+
+    
+    --color1: #1d1d1d;
+    --color2: #222;
+    --color3: #1f404c; 
+    --color4: #1f404c61; 
+
+
+    --second-color: #FFAA1D;
+     
+
+}
+
+body {
+    background-color: #1f404c28;
+}
+
+p{
+    color: #0A0B2E;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+@media screen and (max-width: 901px){
+    h1,h2,h3,h4,h5{
+        font-size: 1.5rem;
+    }
+
+    p{
+        font-size: 1rem;
+    }
+}
+

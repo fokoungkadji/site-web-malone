@@ -1,0 +1,29 @@
+
+
+h1 {
+    color: var(--color1);
+}
+
+h2 {
+    color: var(--color1);
+}
+
+main {
+    margin: 5% 18%;
+    border-top: 10px solid var(--second-color1);
+    background-color: white;
+    padding: 2%; 
+
+}
+
+span {
+    font-weight: bold;
+}
+
+
+@media screen and (max-width: 901px) {
+    main {
+        margin: 5%;
+    }
+
+}

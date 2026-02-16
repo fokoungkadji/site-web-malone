@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'services/css/service.css' %}">
+
+<div class="uk-height-medium uk-flex uk-flex-center uk-flex-middle uk-background-cover"
+  data-src="{% static 'main/images/genieCivil/casque.jpg' %}" uk-img>
+  <!-- <div class="uk-overlay-primary"></div> -->
+  <div class="uk-text-center uk-overlay uk-overlay-primary div-image-in">
+
+    <h2 class="service uk-heading-medium">Nos Réalisations</h2>
+  </div>
+</div>
+<!-- Section Nos Services -->
+<section class="uk-section">
+  <div class="uk-container">
+    
+    <div class="uk-child-width-1-3@m" uk-grid>
+
+      {% for realisation in realisations %}
+      <div>
+        <div class="uk-card uk-card-default">
+          <div class="uk-card-media-top">
+            <img src="{{ realisation.image }}" alt="{{realisation.name}}">
+          </div>
+          <div class="uk-card-body">
+            <h3 class="uk-card-title">{{realisation.name}} </h3>
+            <p>{{realisation.description}}</p>
+            <span class="card-date">{{realisation.date}}</span>
+          </div>
+        </div>
+      </div>
+
+      {% endfor %}
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

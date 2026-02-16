@@ -1,0 +1,22 @@
+.service{
+    color: var(--color1);
+
+}
+.uk-card-title{
+    color:var(--second-color);
+}
+
+.card-date{
+    color:var(--second-color);
+    float:right;
+
+}
+
+.div-image-in {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

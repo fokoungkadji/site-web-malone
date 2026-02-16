@@ -1,0 +1,111 @@
+{% load static %}
+{% load myfilter %}
+
+
+<link rel="stylesheet" href="{% static 'main/css/navbar.css' %}">
+
+
+<header class="uk-visible@m">
+    <div class="header-top uk-background-secondary">
+        <div class="header-top-left">
+            Contact: +237 696 17 54 05 | +237 674 61 18 36 | +237 620 67 39 28 | Marlonfreddy466@gmail.com
+        </div>
+        <div class="header-top-right">
+
+            <a href="https://www.facebook.com/profile.php?id=61566750013244"
+                class="uk-icon-button  uk-margin-small-right" uk-icon="facebook"></a>
+            <a href="https://wa.me/237696175405?text=Bonjour,%20je%20souhaite%20%avoir%20plus%20d'informations"
+                class="uk-icon-button  uk-margin-small-right" uk-icon="whatsapp"></a>
+            <a href="//t.me/@FREDDYMARLON?text=Bonjour,%20je%20souhaite%20%avoir%20plus%20d'informations"
+                class="uk-icon-button  uk-margin-small-right" uk-icon="telegram"></a>
+        </div>
+    </div>
+    <nav uk-sticky="start: 20vh; animation: uk-animation-slide-top" class="">
+        <div class="uk-container">
+            <div uk-navbar class="uk-navbar">
+                <div class="uk-navbar-left">
+                    <a href="/">
+                        <img id="header-logo" src='{% static "main/images/logo.jpg" %}' alt="">
+                    </a>
+                    <ul class="uk-navbar-nav">
+                        <li class="{{ selected_tab|filter_selected:'home' }}">
+                            <a href="/">ACCUEIL</a>
+                        </li>
+                        <li class="{{ selected_tab|filter_selected:'about' }}"><a href="{% url 'main:about' %}">A PROPOS</a>
+                        </li>
+
+                        <li class="{{ selected_tab|filter_selected:'service' }}"><a href="#">SERVICES</a>
+                            <div class="uk-navbar-dropdown">
+                                <ul class="uk-nav uk-navbar-dropdown-nav">
+                                    {% display_categories_in_navbar %}
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li class="{{ selected_tab|filter_selected:'realisation' }}">
+                            <a href="{% url 'services:realisation' %}">REALISATIONS</a>
+                        </li>
+
+                        <li class="{{ selected_tab|filter_selected:'contact' }}"><a href="{% url 'main:contact' %}">CONTACT</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+    </nav>
+</header>
+<div>
+    <nav uk-sticky="start: 25vh; animation: uk-animation-slide-down" class="uk-navbar-container" style="background-color: black;">
+        <div uk-navbar="dropbar: true" class="my-mobile-header uk-hidden@m" >
+            <div class="uk-navbar-left" >
+                <a href="/" class="uk-margin-left">
+                    <img id="header-logo" src='{% static "main/images/logo.jpg" %}' alt="logo"
+                        style="width: 30px;height: 30px;">
+                </a>
+            </div>
+            
+            <div class="uk-navbar-right uk-inline" >
+                
+                <a class="uk-navbar-toggle uk-navbar-toggle-animate uk-margin-right" uk-navbar-toggle-icon href="#"></a>
+
+
+                <div uk-dropdown="pos:bottom-center" style="background-color: black;">
+                    <ul class="uk-nav uk-navbar-dropdown-nav" >
+                        <li class="{{ selected_tab|filter_selected:'home' }}" >
+                            <a href="/" class="nav-link">ACCUEIL</a>
+                        </li>
+                        <li class="{{ selected_tab|filter_selected:'a-propo' }}"><a href="{% url 'main:about' %}" class="nav-link">A PROPOS</a>
+                        </li>
+                        <li class="{{ selected_tab|filter_selected:'Services' }} uk-inline">
+                            <a href="" class="nav-link">SERVICES</a>
+                            <div style="background-color: black;" uk-dropdown="pos: right-top">
+                                <ul class="uk-nav uk-navbar-dropdown-nav" class="nav-link">
+                                    {% display_categories_in_navbar %}
+                                </ul>
+                            </div>
+
+                        </li>
+                        <li class="{{ selected_tab|filter_selected:'Realisations' }}">
+                            <a href="{% url 'services:realisation' %}" class="nav-link">REALISATIONS</a>
+
+                        </li>
+                        
+                        <li class="{{ selected_tab|filter_selected:'contact' }}"><a href="{% url 'main:contact' %}" class="nav-link">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+            <!-- <div class="uk-navbar-right">
+
+                <a class="contact-us-cta" href="tel:+237655432286">Nous contacter <svg
+                        class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19 12H5m14 0-4 4m4-4-4-4" />
+                    </svg>
+                </a>
+            </div> -->
+        </div>
+    </nav>
+</div>

@@ -1,0 +1,337 @@
+.div-image-in {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#image4-title {
+    color: var(--second-color);
+    font-weight: bold;
+    font-size: 50px;
+
+}
+
+#image4-text {
+    font-size: 22px;
+    font-weight: bold;
+    color: red;
+
+}
+
+.uk-slideshow-items {
+    padding: 0px;
+}
+
+/* style section 1 */
+
+.section-one {
+    background-color: #fff;
+}
+
+.section-one .div1 .uk-panel .section-title {
+    color: var(--second-color);
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.section-one .section-one-p1 {
+    color: var(--color3);
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.section-one .uk-card {
+    background-color: var(--color3);
+}
+
+.section-tree .div-flex {
+
+    display: flex;
+    color: #fff;
+
+}
+
+.section-tree .div-flex .flexe1 {
+    width: 40%;
+    padding-bottom: 20px;
+}
+
+.section-tree {
+    padding: 0px;
+}
+
+.section-tree .div-flex .flexe2 {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+
+}
+
+.section-tree .div-flex .flexe2 .flexe2-p1 {
+    color: #fff;
+    width: 80%;
+}
+
+.section-tree .div-flex .flexe2 h3,
+.section-tree .div-flex .flexe2 h2 {
+    color: var(--second-color);
+    font-weight: 400;
+}
+
+
+.section-tree .div-flex .flexe2 .list-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+}
+
+.section-four .div-flexs .div-flex-pnumb {
+    color: var(--second-color);
+}
+
+.section-four .div-flexs .div-flex-ptext {
+    color: var(--color3);
+}
+
+.section-four .div-flexs2{
+    margin-right: 40px;
+    margin-left: 40px;
+}
+
+.uk-card span,
+#span-or-card,
+#span-or-card2 {
+    color: var(--second-color);
+    border-top: 5px solid var(--second-color);
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+#span-or-card2 {
+    border-top: 10px solid var(--second-color);
+    border-left: 10px solid #fff;
+    padding-bottom: 0%;
+    margin-bottom: 0%;
+    padding-left: 10px;
+    padding-top: 18px;
+}
+
+#p-or-card2 {
+    border-bottom: 10px solid #fff;
+    border-right: 10px solid var(--second-color);
+    padding-bottom: 0%;
+}
+
+.brutalist-card__button {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: 3px solid var(--color2);
+    background-color: #fff;
+    color: var(--color2);
+    position: relative;
+    transition: all 0.2s ease;
+    box-shadow: 5px 5px 0 var(--color2);
+    overflow: hidden;
+    text-decoration: none;
+    margin-bottom: 1rem;
+}
+
+.brutalist-card__button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg,
+            transparent,
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transition: all 0.6s;
+}
+
+.brutalist-card__button:hover::before {
+    left: 100%;
+}
+
+.brutalist-card__button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0 #000;
+    text-decoration: none;
+}
+
+.brutalist-card__button--mark {
+    color: var(--color2);
+}
+
+
+.brutalist-card__button--mark:hover {
+    background-color: var(--second-color);
+    border-color: var(--color2);
+    color: #fff;
+    box-shadow: 7px 7px 0 var(--second-color);
+}
+
+.brutalist-card__button:active {
+    transform: translate(5px, 5px);
+    box-shadow: none;
+}
+
+
+.home-contain .uk-slideshow-items p {
+    color: white;
+    width: 45%;
+    z-index: 5;
+}
+
+
+.home-contain .uk-slideshow-items .uk-text-center {
+    background-color: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* parallex */
+
+.parallax-div {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+
+.parallax-div h2 {
+    font-weight: bold;
+    font-size: 45px;
+    color: var(--second-color);
+
+}
+
+.parallax-div hr {
+    background-color: red;
+    height: 6px;
+    color: red;
+}
+
+.parallax-div p {
+    display: flex;
+    align-items: center;
+    gap: 3%;
+    justify-content: center;
+    color: var(--second-color);
+    font-weight: bold;
+    font-style: italic;
+}
+
+.parallax-div p:nth-child(3):before {
+    content: url("data:image/svg+xml;utf8,<svg width='80' height='80' xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'><path fill-rule='evenodd' d='M6 6a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h3a3 3 0 0 1-3 3H5a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2H6Zm9 0a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h3a3 3 0 0 1-3 3h-1a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2h-3Z' clip-rule='evenodd'/></svg>");
+}
+
+.parallax-div p:nth-child(3)::after {
+    content: url("data:image/svg+xml;utf8,<svg width='80' height='80' xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'><path fill-rule='evenodd' d='M6 6a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h3a3 3 0 0 1-3 3H5a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2H6Zm9 0a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h3a3 3 0 0 1-3 3h-1a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2h-3Z' clip-rule='evenodd'/></svg>");
+}
+
+.home-title span {
+    color: var(--second-color);
+}
+
+.section-one-p3 {
+    color: var(--second-color);
+    font-weight: 700;
+    font-size: 1.5rem;
+
+}
+
+.testimony-head{
+    padding: 40px;
+    /* display: none; */
+    
+}
+
+
+
+
+@media screen and (max-width: 901px) {
+
+    .uk-height-large{
+        height: 280px;
+    }
+
+    #image4-title,
+    .uk-section .section-title,
+    .uk-section .div1 .uk-panel .section-title,
+    .uk-section .div1 .uk-panel .section-title element{
+        font-size: 1.5rem;
+    }
+
+   .p-12px{
+        font-size: 13px;
+    }
+
+    #p-1rem,#image4-text,.p-1rem{
+        font-size: 1rem;
+    }
+
+    .parallax-div {
+        height: 400px;
+    }
+
+    .parallax-div h2 {
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+
+    .parallax-div p:nth-child(3):before {
+        content: url("data:image/svg+xml;utf8,<svg width='40' height='40' xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'><path fill-rule='evenodd' d='M6 6a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h3a3 3 0 0 1-3 3H5a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2H6Zm9 0a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h3a3 3 0 0 1-3 3h-1a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2h-3Z' clip-rule='evenodd'/></svg>");
+    }
+
+    .parallax-div p:nth-child(3)::after {
+        content: url("data:image/svg+xml;utf8,<svg width='40' height='40' xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'><path fill-rule='evenodd' d='M6 6a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h3a3 3 0 0 1-3 3H5a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2H6Zm9 0a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h3a3 3 0 0 1-3 3h-1a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2h-3Z' clip-rule='evenodd'/></svg>");
+    }
+
+
+    .section-tree{
+        padding: 20px;
+    }
+    .section-tree .div-flex .flexe2 {
+        width: 99%;
+        padding: 1%;
+    }
+
+    .section-tree .div-flex .flexe2 .flexe2-p1,
+    .section-tree .div-flex .flexe2 .list-box {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    #flexe1 {
+
+        width: 100%;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+
+    .testimony-head{
+        display: none;
+    }
+
+}

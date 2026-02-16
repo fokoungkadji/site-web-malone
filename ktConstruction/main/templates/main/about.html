@@ -1,0 +1,188 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'main/css/about.css' %}">
+
+<div class="uk-height-medium uk-flex uk-flex-center uk-flex-middle uk-background-cover"
+  data-src="{% static 'main/images/genieCivil/casque.jpg' %}" uk-img>
+  <!-- <div class="uk-overlay-primary"></div> -->
+  <div class="uk-text-center uk-overlay uk-overlay-primary div-image-in">
+
+    <h2 class="service uk-heading-medium">Qui Sommes nous</h2>
+  </div>
+</div>
+<!-- Section a propo -->
+<section class="uk-section uk-background-default">
+  <div class="uk-container">
+    <div class="uk-child-width-expand@m uk-text-center" uk-grid>
+      <div>
+        <h2 class="about-title">
+          Votre partenaire dans la construction
+        </h2>
+        <p>
+          KT-Construction est votre partenaire idéal pour tous vos projets de bâtiment. De la conception à la livraison,
+          nous mettons notre savoir-faire et notre expertise à votre service. Nous réalisons vos travaux avec la plus
+          grande qualité, en respectant les délais contractuels et toutes les normes en vigueur. Chaque projet étant
+          unique, nous vous offrons une assistance technique sur mesure et un accompagnement rigoureux. Avec
+          KT-Construction, vos exigences deviennent notre défi.
+        </p>
+        <p>
+          Une entreprise citoyenne, responsable et engagée
+          Chez KT-Construction, nous croyons que la performance passe aussi par le respect de nos engagements humains et
+          environnementaux.
+        </p>
+        <p class="p-flex uk-flex">
+          <i class="fa fa-hand-o-right"></i>
+          Valorisation des ressources humaines
+        </p>
+        <p class="p-flex uk-flex">
+          <i class="fa fa-hand-o-right"></i>
+          Hygiène, Sécurité et Environnement
+        </p>
+      </div>
+      <div class="">
+        <div class="uk-height-large uk-flex uk-flex-center uk-flex-middle uk-background-cover uk-light"
+          data-src="{% static 'main/images/genieCivil/imag35.jpg' %}" uk-img>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="uk-section section-tree uk-background-secondary">
+  <div class="div-flex uk-grid-column-small uk-grid-row-large uk-child-width-1-3@s" uk-grid>
+
+    <div class="flexe2">
+      <div class="">
+        <!-- <i class="uk-text-uppercase uk-text-primary">Ils nous font confiance</i> -->
+        <h2 class=" uk-heading-medium uk-text-stroke" style="color: #fff;">
+          Nous avons des solutions complètes pour tous vos projets de construction
+        </h2>
+        <a href="{% url 'main:contact' %}">EXPLOREZ NOS SOLUTIONS <span uk-icon="arrow-right"></span></a>
+      </div>
+    </div>
+    <div class="flexe1" id="flexe1">
+      <div class="uk-height-medium uk-flex uk-flex-center uk-flex-middle uk-background-cover uk-light"
+        data-src="{% static 'main/images/genieCivil/imag34.jpg' %}" uk-img>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="uk-section last-section">
+  <div class="uk-container">
+    <h2 class="uk-text-center"><span uk-icon="users"></span> Notre équipe</h2>
+    <!-- <div class="uk-grid-match uk-child-width-expand@s uk-text-center" uk-grid>
+      <div class="staff">
+        <div class="contain1">
+          <h3 class="uk-text-uppercase">Tadoum freddy</h3>
+          <p>Ingénieur en batiment</p>
+        </div>
+        <div class="contain2">
+          <p>
+            dgjvcjqcvvcbwjbkjqhvxhsfwbkjbgqshfdsqfxvwbxvwcxsvkshq
+          </p>
+        </div>
+      </div>
+      <div class="staff ">
+        <div class="contain1">
+          <h3 class="uk-text-uppercase">Tadoum freddy</h3>
+          <p>Ingénieur en batiment</p>
+        </div>
+        <div class="contain2">
+          <p>
+            dgjvcjqcvvcbwjbkjqhvxhsfwbkjbgqshfdsqfxvwbxvwcxsvkshq
+          </p>
+        </div>
+      </div>
+      <div class="staff">
+        <div class="contain1">
+          <h3 class="uk-text-uppercase">Tadoum freddy</h3>
+          <p>Ingénieur en batiment</p>
+        </div>
+        <div class="contain2">
+          <p>
+            dgjvcjqcvvcbwjbkjqhvxhsfwbkjbgqshfdsqfxvwbxvwcxsvkshq
+          </p>
+        </div>
+      </div>
+      <div class="staff">
+        <div class="contain1">
+          <h3 class="uk-text-uppercase">Tadoum freddy</h3>
+          <p>Ingénieur en batiment</p>
+        </div>
+        <div class="contain2">
+          <p>
+            dgjvcjqcvvcbwjbkjqhvxhsfwbkjbgqshfdsqfxvwbxvwcxsvkshq
+          </p>
+        </div>
+      </div>
+    </div> -->
+
+    <div class="uk-child-width-expand@s uk-text-center" uk-grid>
+      <div>
+        <div class="uk-card uk-card-default uk-card-body staff">
+          <div class="contain1">
+            <h3 class="uk-text-uppercase">Tadoum freddy</h3>
+            <span>PDG / CEO</span>
+            <p>Ingénieur Génie Civil</p>
+          </div>
+          <div class="contain2">
+            <p>
+              dgjvcjqcvvcbwjbkjqhvxhsfwbkj
+              bgqshfdsqfxvwbxvwcxsvkshq
+            </p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="uk-card uk-card-default uk-card-body staff">
+          <div class="contain1">
+            <h3 class="uk-text-uppercase">Tadoum freddy</h3>
+            <span>PDG / CEO</span>
+            <p>Ingénieur en batiment</p>
+          </div>
+          <div class="contain2">
+            <p>
+              dgjvcjqcvvcbwjbkjqhvxhsfwb
+              kjbgqshfdsqfxvwbxvwcxsvkshq
+            </p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="uk-card uk-card-default uk-card-body staff">
+          <div class="contain1">
+            <h3 class="uk-text-uppercase">Tadoum freddy</h3>
+            <span>PDG / CEO</span>
+            <p>Ingénieur en batiment</p>
+          </div>
+          <div class="contain2">
+            <p>
+              dgjvcjqcvvcbwjbkjqhvxhsfwbkjbgq
+              shfdsqfxvwbxvwcxsvkshq
+            </p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="uk-card uk-card-default uk-card-body staff">
+          <div class="contain1">
+            <h3 class="uk-text-uppercase">Tadoum freddy</h3>
+            <span>PDG / CEO</span>
+            <p>Ingénieur en batiment</p>
+          </div>
+          <div class="contain2">
+            <p>
+              dgjvcjqcvvcbwjbkjqhvxhsfwbkj bgqshfdsqfxvwbxvwcxsvkshq
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
